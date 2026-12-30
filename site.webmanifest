@@ -1,0 +1,15 @@
+{
+  "name": "VernierGrid Press",
+  "short_name": "VernierGrid",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F3EC",
+  "theme_color": "#14284B",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "800x800",
+      "type": "image/png"
+    }
+  ]
+}

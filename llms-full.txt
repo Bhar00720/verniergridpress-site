@@ -1,0 +1,63 @@
+# VernierGrid Press — Live Product & Specification Catalog
+
+Domain: https://verniergridpress.com | Contact: hello@verniergridpress.com | Mode: live | Updated: 2026-12-30
+Pricing: Displayed regionally on Amazon and Zazzle.
+
+## VG-A-001 — Resistor Color Code & Ohm's Law
+- URL: https://verniergridpress.com/products/resistor-ohms-law/
+- Summary: Instant 4-band and 5-band resistor decoding plus power wheel math
+- Design Quality: Large high-contrast color swatches stay distinct under warm LED bench lighting
+- Format (deskmat): 32"×16" Desk Mat — Available on Zazzle
+- Format (workbook): 120-Page Paperback (6"×9") — Available on Amazon Global
+
+## VG-A-002 — Audio Mixing EQ & Loudness Chart
+- URL: https://verniergridpress.com/products/audio-eq-mastering/
+- Summary: Real LUFS loudness targets and cut/boost problem words on your desk
+- Design Quality: Actionable problem-frequency words replace vague empty graphs
+- Format (deskmat): 32"×16" Desk Mat — Available on Zazzle
+- Format (workbook): 120-Page Paperback (6"×9") — Available on Amazon Global
+- Format (blanket): 50"×60" Chladni Fleece Blanket — Available on Zazzle
+
+## VG-A-003 — 3D Modeling & Sculpting Shortcuts
+- URL: https://verniergridpress.com/products/3d-modeling-hotkeys/
+- Summary: Master 60+ 3D viewport and sculpting hotkeys at a glance
+- Design Quality: Oversized high-contrast keycaps readable at arm's length with 0.75in safe edge
+- Format (workbook): 120-Page Paperback (6"×9") — Available on Amazon Global
+- Format (blanket): 50"×60" Voronoi Throw Blanket — Available on Zazzle
+
+## VG-A-004 — Modal Editor Motions Reference
+- URL: https://verniergridpress.com/products/modal-editor-motions/
+- Summary: Stop memorizing hjkl combos—keep them right under your hands
+- Design Quality: Clean grouped motion grammar avoids cramped tiny font complaints
+- Format (workbook): 120-Page Paperback (6"×9") — Available on Amazon Global
+
+## VG-A-010 — 32-Bit MCU & GPIO Pinout Guide
+- URL: https://verniergridpress.com/products/microcontroller-gpio-pinout/
+- Summary: Explicit strapping pin warnings and 3.3V logic callouts stop fried boards
+- Design Quality: Highlights WiFi ADC conflicts and input-only GPIOs in bold color
+- Format (deskmat): 32"×16" Desk Mat — Available on Zazzle
+
+## VG-A-019 — Amateur Radio Band Plan Chart
+- URL: https://verniergridpress.com/products/ham-radio-band-plan/
+- Summary: Clean HF/VHF band chart NATO phonetics and Q-codes for your shack
+- Design Quality: Uses crisp color-coded privilege bars easy to scan
+- Format (deskmat): 32"×16" Desk Mat — Available on Zazzle
+
+## VG-A-022 — IPv4 Subnetting & CIDR Chart
+- URL: https://verniergridpress.com/products/ipv4-subnetting-cidr/
+- Summary: No more mental binary math—full /8 to /32 CIDR chart right here
+- Design Quality: Includes common TCP/UDP ports and private RFC 1918 blocks
+- Format (deskmat): 32"×16" Desk Mat — Available on Zazzle
+- Format (blanket): 50"×60" Voronoi Fleece Blanket — Available on Zazzle
+
+## VG-P-001 — 1903 Espresso Machine Patent Blueprint
+- URL: https://verniergridpress.com/products/espresso-machine-us726793/
+- Summary: Archival blueprint restoration of Luigi Bezzera's 1903 coffee-making machine (U.S. Patent No. 726,793, Public Domain).
+- Design Quality: Restored at 300 DPI onto deep #14284B blueprint navy with zero yellowing, crisp white technical linework, and museum-grade title block.
+- Format (wall-art): 18"×24" Blueprint Print — Available on Zazzle
+
+## VG-M-001 — Crater Lake Oregon Bathymetry Map
+- URL: https://verniergridpress.com/products/crater-lake-oregon/
+- Summary: Minimalist depth-contour bathymetry map of Crater Lake, Oregon (42°57' N, 122°06' W, max depth 1,949 ft, elev. 6,178 ft).
+- Design Quality: Layered oceanic teal depth contours on crisp deep navy with verified coordinates, north arrow, and clean scale bar.
+- Format (wall-art): 18"×24" Bathymetry Map — Available on Zazzle
