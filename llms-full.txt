@@ -1,6 +1,6 @@
 # VernierGrid Press — Live Product & Specification Catalog
 
-Domain: https://verniergridpress.com | Contact: hello@verniergridpress.com | Mode: live | Updated: 2026-12-30
+Domain: https://verniergridpress.com | Contact: hello@verniergridpress.com | Mode: live | Updated: 2026-12-31
 Pricing: Displayed regionally on Amazon and Zazzle.
 
 ## VG-A-001 — Resistor Color Code & Ohm's Law
